@@ -1,0 +1,106 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.manifest
+*.spec
+
+# ==========================
+# Virtual Environments
+# ==========================
+venv/
+.env/
+env/
+.venv/
+ENV/
+env.bak/
+
+# ==========================
+# IDEs / Editors
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# ==========================
+# Streamlit
+# ==========================
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# ==========================
+# Logs / Outputs
+# ==========================
+*.log
+logs/
+nohup.out
+
+# ==========================
+# Data / Cache / Checkpoints
+# ==========================
+*.db
+*.sqlite3
+*.pkl
+*.pckl
+*.h5
+*.hdf5
+*.pt
+*.ckpt
+*.weights
+.cache/
+data/
+datasets/
+tmp/
+temp/
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/
+*.ipynb_save
+*.ipynb_convert
+
+# ==========================
+# LangChain / Vector Stores
+# ==========================
+chroma/
+faiss_index/
+.vectorstore/
+*.faiss
+*.pkl
+
+# ==========================
+# Environment & Keys
+# ==========================
+.env
+.env.*
+*.json
+api_keys.txt
+openai_api_key.txt
+pinecone_api_key.txt
+
+# ==========================
+# Miscellaneous
+# ==========================
+*.zip
+*.tar
+*.gz
+*.rar
